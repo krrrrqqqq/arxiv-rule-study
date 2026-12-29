@@ -1,0 +1,934 @@
+month,server,kind,count
+2023-01,Authorea,all,13
+2023-01,Authorea,rev,1
+2023-01,Engineering Archive (engrXiv),all,1
+2023-01,Figshare,all,2
+2023-01,HAL,all,41
+2023-01,HAL,rev,2
+2023-01,OSF Preprints (OSF Preprints),all,78
+2023-01,OSF Preprints (OSF Preprints),rev,8
+2023-01,Open Science Framework,all,44
+2023-01,Open Science Framework,rev,3
+2023-01,Preprints.org,all,13
+2023-01,Preprints.org,rev,3
+2023-01,Research Square,all,161
+2023-01,Research Square,rev,8
+2023-01,SSRN Electronic Journal,all,3845
+2023-01,SSRN Electronic Journal,rev,150
+2023-01,TechRxiv,all,40
+2023-01,Zenodo (CERN European Organization for Nuclear Research),all,21
+2023-01,arXiv,all,1232
+2023-01,arXiv,rev,40
+2023-02,Authorea,all,12
+2023-02,Authorea,rev,1
+2023-02,Engineering Archive (engrXiv),all,6
+2023-02,HAL,all,26
+2023-02,OSF Preprints (OSF Preprints),all,79
+2023-02,OSF Preprints (OSF Preprints),rev,4
+2023-02,Open Science Framework,all,2
+2023-02,Preprints.org,all,13
+2023-02,Preprints.org,rev,1
+2023-02,Research Square,all,122
+2023-02,Research Square,rev,3
+2023-02,SSRN Electronic Journal,all,21
+2023-02,TechRxiv,all,72
+2023-02,TechRxiv,rev,8
+2023-02,Zenodo (CERN European Organization for Nuclear Research),all,13
+2023-02,arXiv,all,1100
+2023-02,arXiv,rev,39
+2023-03,Authorea,all,24
+2023-03,Authorea,rev,1
+2023-03,Engineering Archive (engrXiv),all,3
+2023-03,Engineering Archive (engrXiv),rev,1
+2023-03,HAL,all,17
+2023-03,OSF Preprints (OSF Preprints),all,84
+2023-03,OSF Preprints (OSF Preprints),rev,1
+2023-03,Open Science Framework,all,4
+2023-03,Preprints.org,all,7
+2023-03,Research Square,all,176
+2023-03,Research Square,rev,5
+2023-03,SSRN Electronic Journal,all,20
+2023-03,SSRN Electronic Journal,rev,1
+2023-03,TechRxiv,all,55
+2023-03,TechRxiv,rev,6
+2023-03,Zenodo (CERN European Organization for Nuclear Research),all,10
+2023-03,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2023-03,arXiv,all,1353
+2023-03,arXiv,rev,35
+2023-04,Authorea,all,22
+2023-04,Authorea,rev,3
+2023-04,Engineering Archive (engrXiv),all,2
+2023-04,Figshare,all,1
+2023-04,HAL,all,10
+2023-04,OSF Preprints (OSF Preprints),all,62
+2023-04,OSF Preprints (OSF Preprints),rev,4
+2023-04,Preprints.org,all,17
+2023-04,Preprints.org,rev,1
+2023-04,Research Square,all,128
+2023-04,Research Square,rev,3
+2023-04,SSRN Electronic Journal,all,24
+2023-04,TechRxiv,all,67
+2023-04,TechRxiv,rev,6
+2023-04,Zenodo (CERN European Organization for Nuclear Research),all,12
+2023-04,arXiv,all,1265
+2023-04,arXiv,rev,40
+2023-05,Authorea,all,28
+2023-05,Authorea,rev,2
+2023-05,Engineering Archive (engrXiv),all,6
+2023-05,Figshare,all,1
+2023-05,HAL,all,20
+2023-05,OSF Preprints (OSF Preprints),all,54
+2023-05,OSF Preprints (OSF Preprints),rev,6
+2023-05,Open Science Framework,all,3
+2023-05,Preprints.org,all,27
+2023-05,Preprints.org,rev,4
+2023-05,Research Square,all,147
+2023-05,Research Square,rev,3
+2023-05,SSRN Electronic Journal,all,29
+2023-05,SSRN Electronic Journal,rev,2
+2023-05,TechRxiv,all,81
+2023-05,TechRxiv,rev,6
+2023-05,Zenodo (CERN European Organization for Nuclear Research),all,14
+2023-05,arXiv,all,1711
+2023-05,arXiv,rev,35
+2023-06,Authorea,all,13
+2023-06,Engineering Archive (engrXiv),all,10
+2023-06,Figshare,all,1
+2023-06,Figshare,rev,1
+2023-06,HAL,all,33
+2023-06,OSF Preprints (OSF Preprints),all,57
+2023-06,Open Science Framework,all,1
+2023-06,Preprints.org,all,28
+2023-06,Preprints.org,rev,1
+2023-06,Research Square,all,177
+2023-06,Research Square,rev,11
+2023-06,SSRN Electronic Journal,all,28
+2023-06,TechRxiv,all,101
+2023-06,TechRxiv,rev,9
+2023-06,Zenodo (CERN European Organization for Nuclear Research),all,19
+2023-06,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2023-06,arXiv,all,1555
+2023-06,arXiv,rev,29
+2023-07,Authorea,all,15
+2023-07,Authorea,rev,1
+2023-07,Engineering Archive (engrXiv),all,3
+2023-07,Figshare,all,1
+2023-07,HAL,all,26
+2023-07,OSF Preprints (OSF Preprints),all,50
+2023-07,OSF Preprints (OSF Preprints),rev,2
+2023-07,Preprints.org,all,33
+2023-07,Preprints.org,rev,1
+2023-07,Research Square,all,195
+2023-07,Research Square,rev,6
+2023-07,SSRN Electronic Journal,all,35
+2023-07,SSRN Electronic Journal,rev,3
+2023-07,TechRxiv,all,87
+2023-07,TechRxiv,rev,6
+2023-07,Zenodo (CERN European Organization for Nuclear Research),all,14
+2023-07,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2023-07,arXiv,all,1375
+2023-07,arXiv,rev,35
+2023-08,Authorea,all,18
+2023-08,Engineering Archive (engrXiv),all,3
+2023-08,HAL,all,8
+2023-08,OSF Preprints (OSF Preprints),all,101
+2023-08,OSF Preprints (OSF Preprints),rev,6
+2023-08,Open Science Framework,all,4
+2023-08,Open Science Framework,rev,1
+2023-08,Preprints.org,all,27
+2023-08,Preprints.org,rev,4
+2023-08,Research Square,all,242
+2023-08,Research Square,rev,4
+2023-08,SSRN Electronic Journal,all,30
+2023-08,SSRN Electronic Journal,rev,1
+2023-08,TechRxiv,all,82
+2023-08,TechRxiv,rev,4
+2023-08,Zenodo (CERN European Organization for Nuclear Research),all,14
+2023-08,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2023-08,arXiv,all,1442
+2023-08,arXiv,rev,40
+2023-09,Authorea,all,21
+2023-09,Authorea,rev,1
+2023-09,Engineering Archive (engrXiv),all,3
+2023-09,HAL,all,24
+2023-09,OSF Preprints (OSF Preprints),all,107
+2023-09,OSF Preprints (OSF Preprints),rev,6
+2023-09,Open Science Framework,all,1
+2023-09,Preprints.org,all,20
+2023-09,Research Square,all,158
+2023-09,Research Square,rev,4
+2023-09,SSRN Electronic Journal,all,22
+2023-09,SSRN Electronic Journal,rev,1
+2023-09,TechRxiv,all,74
+2023-09,TechRxiv,rev,5
+2023-09,Zenodo (CERN European Organization for Nuclear Research),all,19
+2023-09,arXiv,all,1508
+2023-09,arXiv,rev,31
+2023-10,Authorea,all,22
+2023-10,Authorea,rev,5
+2023-10,Engineering Archive (engrXiv),all,6
+2023-10,HAL,all,25
+2023-10,OSF Preprints (OSF Preprints),all,84
+2023-10,OSF Preprints (OSF Preprints),rev,6
+2023-10,Preprints.org,all,29
+2023-10,Preprints.org,rev,1
+2023-10,Research Square,all,176
+2023-10,Research Square,rev,8
+2023-10,SSRN Electronic Journal,all,27
+2023-10,SSRN Electronic Journal,rev,3
+2023-10,TechRxiv,all,98
+2023-10,TechRxiv,rev,5
+2023-10,Zenodo (CERN European Organization for Nuclear Research),all,14
+2023-10,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2023-10,arXiv,all,1809
+2023-10,arXiv,rev,38
+2023-11,Authorea,all,15
+2023-11,Authorea,rev,1
+2023-11,Engineering Archive (engrXiv),all,1
+2023-11,Figshare,all,1
+2023-11,HAL,all,23
+2023-11,OSF Preprints (OSF Preprints),all,45
+2023-11,OSF Preprints (OSF Preprints),rev,4
+2023-11,Open Science Framework,all,2
+2023-11,Preprints.org,all,39
+2023-11,Preprints.org,rev,3
+2023-11,Research Square,all,138
+2023-11,Research Square,rev,10
+2023-11,SSRN Electronic Journal,all,26
+2023-11,SSRN Electronic Journal,rev,1
+2023-11,TechRxiv,all,67
+2023-11,TechRxiv,rev,6
+2023-11,Zenodo (CERN European Organization for Nuclear Research),all,9
+2023-11,arXiv,all,1806
+2023-11,arXiv,rev,43
+2023-12,Authorea,all,4
+2023-12,Engineering Archive (engrXiv),all,5
+2023-12,Engineering Archive (engrXiv),rev,1
+2023-12,Figshare,all,1
+2023-12,HAL,all,25
+2023-12,HAL,rev,1
+2023-12,OSF Preprints (OSF Preprints),all,45
+2023-12,OSF Preprints (OSF Preprints),rev,2
+2023-12,Open Science Framework,all,1
+2023-12,Preprints.org,all,50
+2023-12,Preprints.org,rev,6
+2023-12,Research Square,all,147
+2023-12,Research Square,rev,4
+2023-12,SSRN Electronic Journal,all,10
+2023-12,TechRxiv,all,70
+2023-12,TechRxiv,rev,7
+2023-12,Zenodo (CERN European Organization for Nuclear Research),all,13
+2023-12,arXiv,all,1599
+2023-12,arXiv,rev,43
+2024-01,Authorea,all,43
+2024-01,Authorea,rev,2
+2024-01,Engineering Archive (engrXiv),all,5
+2024-01,Figshare,all,3
+2024-01,HAL,all,87
+2024-01,OSF Preprints (OSF Preprints),all,27
+2024-01,OSF Preprints (OSF Preprints),rev,2
+2024-01,Open Science Framework,all,100
+2024-01,Open Science Framework,rev,5
+2024-01,Preprints.org,all,37
+2024-01,Preprints.org,rev,3
+2024-01,Research Square,all,176
+2024-01,Research Square,rev,3
+2024-01,SSRN Electronic Journal,all,5667
+2024-01,SSRN Electronic Journal,rev,312
+2024-01,TechRxiv,all,52
+2024-01,TechRxiv,rev,7
+2024-01,Zenodo (CERN European Organization for Nuclear Research),all,21
+2024-01,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2024-01,arXiv,all,1804
+2024-01,arXiv,rev,69
+2024-01,viXra,all,2
+2024-02,Authorea,all,7
+2024-02,Engineering Archive (engrXiv),all,6
+2024-02,HAL,all,27
+2024-02,OSF Preprints (OSF Preprints),all,15
+2024-02,OSF Preprints (OSF Preprints),rev,1
+2024-02,Open Science Framework,all,1
+2024-02,Preprints.org,all,32
+2024-02,Preprints.org,rev,2
+2024-02,Research Square,all,190
+2024-02,Research Square,rev,6
+2024-02,SSRN Electronic Journal,all,37
+2024-02,SSRN Electronic Journal,rev,3
+2024-02,TechRxiv,all,35
+2024-02,TechRxiv,rev,5
+2024-02,Zenodo (CERN European Organization for Nuclear Research),all,21
+2024-02,arXiv,all,1800
+2024-02,arXiv,rev,62
+2024-03,Authorea,all,17
+2024-03,Authorea,rev,1
+2024-03,Engineering Archive (engrXiv),all,6
+2024-03,HAL,all,25
+2024-03,OSF Preprints (OSF Preprints),all,19
+2024-03,OSF Preprints (OSF Preprints),rev,1
+2024-03,Open Science Framework,all,2
+2024-03,Preprints.org,all,32
+2024-03,Preprints.org,rev,1
+2024-03,Research Square,all,212
+2024-03,Research Square,rev,4
+2024-03,SSRN Electronic Journal,all,42
+2024-03,SSRN Electronic Journal,rev,1
+2024-03,TechRxiv,all,41
+2024-03,TechRxiv,rev,7
+2024-03,Zenodo (CERN European Organization for Nuclear Research),all,17
+2024-03,arXiv,all,1889
+2024-03,arXiv,rev,41
+2024-04,Authorea,all,15
+2024-04,Engineering Archive (engrXiv),all,5
+2024-04,Engineering Archive (engrXiv),rev,1
+2024-04,HAL,all,24
+2024-04,OSF Preprints (OSF Preprints),all,18
+2024-04,Open Science Framework,all,6
+2024-04,Open Science Framework,rev,1
+2024-04,Preprints.org,all,37
+2024-04,Preprints.org,rev,3
+2024-04,Research Square,all,196
+2024-04,Research Square,rev,4
+2024-04,SSRN Electronic Journal,all,36
+2024-04,SSRN Electronic Journal,rev,2
+2024-04,TechRxiv,all,48
+2024-04,TechRxiv,rev,3
+2024-04,Zenodo (CERN European Organization for Nuclear Research),all,24
+2024-04,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2024-04,arXiv,all,1722
+2024-04,arXiv,rev,63
+2024-05,Authorea,all,17
+2024-05,Authorea,rev,1
+2024-05,Engineering Archive (engrXiv),all,2
+2024-05,HAL,all,17
+2024-05,OSF Preprints (OSF Preprints),all,55
+2024-05,Open Science Framework,all,2
+2024-05,Preprints.org,all,35
+2024-05,Preprints.org,rev,5
+2024-05,Research Square,all,157
+2024-05,Research Square,rev,3
+2024-05,SSRN Electronic Journal,all,44
+2024-05,SSRN Electronic Journal,rev,2
+2024-05,TechRxiv,all,31
+2024-05,TechRxiv,rev,1
+2024-05,Zenodo (CERN European Organization for Nuclear Research),all,16
+2024-05,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2024-05,arXiv,all,2086
+2024-05,arXiv,rev,48
+2024-06,Authorea,all,12
+2024-06,Engineering Archive (engrXiv),all,2
+2024-06,HAL,all,28
+2024-06,HAL,rev,1
+2024-06,OSF Preprints (OSF Preprints),all,43
+2024-06,OSF Preprints (OSF Preprints),rev,4
+2024-06,Open Science Framework,all,1
+2024-06,Preprints.org,all,36
+2024-06,Research Square,all,176
+2024-06,Research Square,rev,3
+2024-06,SSRN Electronic Journal,all,40
+2024-06,SSRN Electronic Journal,rev,2
+2024-06,TechRxiv,all,53
+2024-06,TechRxiv,rev,4
+2024-06,Zenodo (CERN European Organization for Nuclear Research),all,24
+2024-06,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2024-06,arXiv,all,2301
+2024-06,arXiv,rev,52
+2024-07,Authorea,all,45
+2024-07,Authorea,rev,4
+2024-07,Engineering Archive (engrXiv),all,7
+2024-07,Engineering Archive (engrXiv),rev,1
+2024-07,HAL,all,26
+2024-07,HAL,rev,1
+2024-07,OSF Preprints (OSF Preprints),all,38
+2024-07,OSF Preprints (OSF Preprints),rev,4
+2024-07,Open Science Framework,all,1
+2024-07,Preprints.org,all,60
+2024-07,Preprints.org,rev,3
+2024-07,Research Square,all,148
+2024-07,Research Square,rev,4
+2024-07,SSRN Electronic Journal,all,33
+2024-07,SSRN Electronic Journal,rev,3
+2024-07,TechRxiv,all,65
+2024-07,TechRxiv,rev,1
+2024-07,Zenodo (CERN European Organization for Nuclear Research),all,24
+2024-07,arXiv,all,2019
+2024-07,arXiv,rev,60
+2024-08,Authorea,all,66
+2024-08,Authorea,rev,2
+2024-08,Engineering Archive (engrXiv),all,2
+2024-08,Engineering Archive (engrXiv),rev,1
+2024-08,Figshare,all,1
+2024-08,HAL,all,22
+2024-08,OSF Preprints (OSF Preprints),all,27
+2024-08,OSF Preprints (OSF Preprints),rev,1
+2024-08,Open Science Framework,all,26
+2024-08,Open Science Framework,rev,1
+2024-08,Preprints.org,all,52
+2024-08,Preprints.org,rev,3
+2024-08,Research Square,all,155
+2024-08,Research Square,rev,5
+2024-08,SSRN Electronic Journal,all,31
+2024-08,TechRxiv,all,91
+2024-08,TechRxiv,rev,8
+2024-08,Zenodo (CERN European Organization for Nuclear Research),all,18
+2024-08,arXiv,all,1849
+2024-08,arXiv,rev,47
+2024-09,Authorea,all,61
+2024-09,Authorea,rev,3
+2024-09,Engineering Archive (engrXiv),all,6
+2024-09,Engineering Archive (engrXiv),rev,3
+2024-09,HAL,all,24
+2024-09,HAL,rev,3
+2024-09,OSF Preprints (OSF Preprints),all,45
+2024-09,OSF Preprints (OSF Preprints),rev,6
+2024-09,Open Science Framework,all,2
+2024-09,Preprints.org,all,84
+2024-09,Preprints.org,rev,8
+2024-09,Research Square,all,151
+2024-09,Research Square,rev,2
+2024-09,SSRN Electronic Journal,all,25
+2024-09,SSRN Electronic Journal,rev,1
+2024-09,TechRxiv,all,56
+2024-09,TechRxiv,rev,2
+2024-09,Zenodo (CERN European Organization for Nuclear Research),all,18
+2024-09,arXiv,all,2084
+2024-09,arXiv,rev,55
+2024-10,Authorea,all,75
+2024-10,Authorea,rev,2
+2024-10,Engineering Archive (engrXiv),all,23
+2024-10,Engineering Archive (engrXiv),rev,11
+2024-10,Figshare,all,1
+2024-10,HAL,all,27
+2024-10,HAL,rev,1
+2024-10,OSF Preprints (OSF Preprints),all,39
+2024-10,OSF Preprints (OSF Preprints),rev,3
+2024-10,Open Science Framework,all,2
+2024-10,Preprints.org,all,66
+2024-10,Preprints.org,rev,10
+2024-10,Research Square,all,141
+2024-10,Research Square,rev,3
+2024-10,SSRN Electronic Journal,all,33
+2024-10,SSRN Electronic Journal,rev,3
+2024-10,TechRxiv,all,89
+2024-10,TechRxiv,rev,6
+2024-10,Zenodo (CERN European Organization for Nuclear Research),all,56
+2024-10,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2024-10,arXiv,all,2729
+2024-10,arXiv,rev,54
+2024-11,Authorea,all,85
+2024-11,Engineering Archive (engrXiv),all,12
+2024-11,Engineering Archive (engrXiv),rev,1
+2024-11,HAL,all,25
+2024-11,OSF Preprints (OSF Preprints),all,64
+2024-11,OSF Preprints (OSF Preprints),rev,5
+2024-11,Open Science Framework,all,2
+2024-11,Preprints.org,all,61
+2024-11,Preprints.org,rev,3
+2024-11,Research Square,all,175
+2024-11,Research Square,rev,4
+2024-11,SSRN Electronic Journal,all,22
+2024-11,TechRxiv,all,123
+2024-11,TechRxiv,rev,8
+2024-11,Zenodo (CERN European Organization for Nuclear Research),all,45
+2024-11,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2024-11,arXiv,all,2252
+2024-11,arXiv,rev,48
+2024-12,Authorea,all,26
+2024-12,Authorea,rev,1
+2024-12,Engineering Archive (engrXiv),all,6
+2024-12,Engineering Archive (engrXiv),rev,1
+2024-12,Figshare,all,1
+2024-12,HAL,all,25
+2024-12,OSF Preprints (OSF Preprints),all,73
+2024-12,OSF Preprints (OSF Preprints),rev,5
+2024-12,Open Science Framework,all,4
+2024-12,Preprints.org,all,60
+2024-12,Preprints.org,rev,6
+2024-12,Research Square,all,107
+2024-12,Research Square,rev,3
+2024-12,SSRN Electronic Journal,all,21
+2024-12,TechRxiv,all,79
+2024-12,TechRxiv,rev,2
+2024-12,Zenodo (CERN European Organization for Nuclear Research),all,61
+2024-12,Zenodo (CERN European Organization for Nuclear Research),rev,2
+2024-12,arXiv,all,2337
+2024-12,arXiv,rev,73
+2025-01,Authorea,all,60
+2025-01,Authorea,rev,3
+2025-01,Engineering Archive (engrXiv),all,5
+2025-01,Figshare,all,15
+2025-01,HAL,all,79
+2025-01,HAL,rev,2
+2025-01,OSF Preprints (OSF Preprints),all,49
+2025-01,Open Science Framework,all,220
+2025-01,Open Science Framework,rev,11
+2025-01,Preprints.org,all,94
+2025-01,Preprints.org,rev,5
+2025-01,Research Square,all,89
+2025-01,Research Square,rev,2
+2025-01,SSRN Electronic Journal,all,11091
+2025-01,SSRN Electronic Journal,rev,419
+2025-01,TechRxiv,all,104
+2025-01,TechRxiv,rev,7
+2025-01,Zenodo (CERN European Organization for Nuclear Research),all,183
+2025-01,Zenodo (CERN European Organization for Nuclear Research),rev,2
+2025-01,arXiv,all,2495
+2025-01,arXiv,rev,56
+2025-02,Authorea,all,28
+2025-02,Engineering Archive (engrXiv),all,6
+2025-02,Figshare,all,1
+2025-02,HAL,all,30
+2025-02,OSF Preprints (OSF Preprints),all,39
+2025-02,OSF Preprints (OSF Preprints),rev,1
+2025-02,Open Science Framework,all,5
+2025-02,Preprints.org,all,76
+2025-02,Preprints.org,rev,8
+2025-02,Research Square,all,50
+2025-02,Research Square,rev,2
+2025-02,SSRN Electronic Journal,all,52
+2025-02,SSRN Electronic Journal,rev,1
+2025-02,TechRxiv,all,68
+2025-02,TechRxiv,rev,5
+2025-02,Zenodo (CERN European Organization for Nuclear Research),all,79
+2025-02,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2025-02,arXiv,all,2846
+2025-02,arXiv,rev,79
+2025-03,Authorea,all,37
+2025-03,Engineering Archive (engrXiv),all,4
+2025-03,HAL,all,31
+2025-03,OSF Preprints (OSF Preprints),all,48
+2025-03,OSF Preprints (OSF Preprints),rev,1
+2025-03,Open Science Framework,all,7
+2025-03,Open Science Framework,rev,1
+2025-03,Preprints.org,all,90
+2025-03,Preprints.org,rev,8
+2025-03,Research Square,all,65
+2025-03,Research Square,rev,4
+2025-03,SSRN Electronic Journal,all,64
+2025-03,SSRN Electronic Journal,rev,3
+2025-03,TechRxiv,all,88
+2025-03,TechRxiv,rev,9
+2025-03,Zenodo (CERN European Organization for Nuclear Research),all,125
+2025-03,Zenodo (CERN European Organization for Nuclear Research),rev,3
+2025-03,arXiv,all,3722
+2025-03,arXiv,rev,85
+2025-04,Authorea,all,34
+2025-04,Authorea,rev,1
+2025-04,Engineering Archive (engrXiv),all,13
+2025-04,Engineering Archive (engrXiv),rev,2
+2025-04,HAL,all,26
+2025-04,HAL,rev,1
+2025-04,OSF Preprints (OSF Preprints),all,73
+2025-04,OSF Preprints (OSF Preprints),rev,1
+2025-04,Open Science Framework,all,8
+2025-04,Open Science Framework,rev,2
+2025-04,Preprints.org,all,98
+2025-04,Preprints.org,rev,16
+2025-04,Research Square,all,145
+2025-04,Research Square,rev,1
+2025-04,SSRN Electronic Journal,all,77
+2025-04,SSRN Electronic Journal,rev,3
+2025-04,TechRxiv,all,113
+2025-04,TechRxiv,rev,10
+2025-04,Zenodo (CERN European Organization for Nuclear Research),all,234
+2025-04,Zenodo (CERN European Organization for Nuclear Research),rev,2
+2025-04,arXiv,all,3130
+2025-04,arXiv,rev,69
+2025-05,Authorea,all,66
+2025-05,Authorea,rev,1
+2025-05,Engineering Archive (engrXiv),all,8
+2025-05,HAL,all,27
+2025-05,HAL,rev,1
+2025-05,OSF Preprints (OSF Preprints),all,80
+2025-05,OSF Preprints (OSF Preprints),rev,2
+2025-05,Open Science Framework,all,14
+2025-05,Open Science Framework,rev,2
+2025-05,Preprints.org,all,117
+2025-05,Preprints.org,rev,11
+2025-05,Research Square,all,135
+2025-05,Research Square,rev,3
+2025-05,SSRN Electronic Journal,all,98
+2025-05,SSRN Electronic Journal,rev,3
+2025-05,TechRxiv,all,105
+2025-05,TechRxiv,rev,10
+2025-05,Zenodo (CERN European Organization for Nuclear Research),all,247
+2025-05,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2025-05,arXiv,all,4106
+2025-05,arXiv,rev,81
+2025-06,Authorea,all,63
+2025-06,Authorea,rev,7
+2025-06,Engineering Archive (engrXiv),all,12
+2025-06,Engineering Archive (engrXiv),rev,1
+2025-06,HAL,all,46
+2025-06,OSF Preprints (OSF Preprints),all,16
+2025-06,OSF Preprints (OSF Preprints),rev,3
+2025-06,Open Science Framework,all,6
+2025-06,Preprints.org,all,102
+2025-06,Preprints.org,rev,5
+2025-06,Research Square,all,139
+2025-06,Research Square,rev,2
+2025-06,SSRN Electronic Journal,all,92
+2025-06,SSRN Electronic Journal,rev,2
+2025-06,TechRxiv,all,124
+2025-06,TechRxiv,rev,8
+2025-06,Zenodo (CERN European Organization for Nuclear Research),all,268
+2025-06,Zenodo (CERN European Organization for Nuclear Research),rev,1
+2025-06,arXiv,all,3458
+2025-06,arXiv,rev,67
+2025-07,Authorea,all,61
+2025-07,Authorea,rev,8
+2025-07,Engineering Archive (engrXiv),all,33
+2025-07,Engineering Archive (engrXiv),rev,1
+2025-07,HAL,all,20
+2025-07,HAL,rev,1
+2025-07,OSF Preprints (OSF Preprints),all,18
+2025-07,OSF Preprints (OSF Preprints),rev,2
+2025-07,Open Science Framework,all,8
+2025-07,Preprints.org,all,126
+2025-07,Preprints.org,rev,13
+2025-07,Research Square,all,172
+2025-07,Research Square,rev,6
+2025-07,SSRN Electronic Journal,all,102
+2025-07,SSRN Electronic Journal,rev,5
+2025-07,TechRxiv,all,150
+2025-07,TechRxiv,rev,14
+2025-07,Zenodo (CERN European Organization for Nuclear Research),all,384
+2025-07,Zenodo (CERN European Organization for Nuclear Research),rev,3
+2025-07,arXiv,all,3435
+2025-07,arXiv,rev,73
+2025-08,Authorea,all,49
+2025-08,Authorea,rev,2
+2025-08,Engineering Archive (engrXiv),all,30
+2025-08,Engineering Archive (engrXiv),rev,1
+2025-08,Figshare,all,2
+2025-08,HAL,all,23
+2025-08,HAL,rev,2
+2025-08,OSF Preprints (OSF Preprints),all,16
+2025-08,OSF Preprints (OSF Preprints),rev,1
+2025-08,Open Science Framework,all,6
+2025-08,Preprints.org,all,84
+2025-08,Preprints.org,rev,7
+2025-08,Research Square,all,185
+2025-08,Research Square,rev,9
+2025-08,SSRN Electronic Journal,all,103
+2025-08,SSRN Electronic Journal,rev,4
+2025-08,TechRxiv,all,145
+2025-08,TechRxiv,rev,17
+2025-08,Zenodo (CERN European Organization for Nuclear Research),all,409
+2025-08,Zenodo (CERN European Organization for Nuclear Research),rev,9
+2025-08,arXiv,all,3829
+2025-08,arXiv,rev,86
+2025-09,Authorea,all,64
+2025-09,Authorea,rev,4
+2025-09,Engineering Archive (engrXiv),all,16
+2025-09,HAL,all,24
+2025-09,HAL,rev,4
+2025-09,OSF Preprints (OSF Preprints),all,2
+2025-09,Open Science Framework,all,9
+2025-09,Preprints.org,all,112
+2025-09,Preprints.org,rev,6
+2025-09,Research Square,all,235
+2025-09,Research Square,rev,4
+2025-09,SSRN Electronic Journal,all,94
+2025-09,SSRN Electronic Journal,rev,1
+2025-09,TechRxiv,all,114
+2025-09,TechRxiv,rev,10
+2025-09,Zenodo (CERN European Organization for Nuclear Research),all,420
+2025-09,Zenodo (CERN European Organization for Nuclear Research),rev,12
+2025-09,arXiv,all,4035
+2025-09,arXiv,rev,54
+2025-10,Authorea,all,48
+2025-10,Authorea,rev,3
+2025-10,Engineering Archive (engrXiv),all,16
+2025-10,Engineering Archive (engrXiv),rev,1
+2025-10,Figshare,all,1
+2025-10,HAL,all,35
+2025-10,Open Science Framework,all,26
+2025-10,Preprints.org,all,125
+2025-10,Preprints.org,rev,8
+2025-10,Research Square,all,234
+2025-10,Research Square,rev,14
+2025-10,SSRN Electronic Journal,all,88
+2025-10,SSRN Electronic Journal,rev,3
+2025-10,TechRxiv,all,207
+2025-10,TechRxiv,rev,23
+2025-10,Zenodo (CERN European Organization for Nuclear Research),all,498
+2025-10,Zenodo (CERN European Organization for Nuclear Research),rev,6
+2025-10,arXiv,all,4554
+2025-10,arXiv,rev,85
+2025-11,Authorea,all,33
+2025-11,Authorea,rev,3
+2025-11,Engineering Archive (engrXiv),all,11
+2025-11,Engineering Archive (engrXiv),rev,3
+2025-11,Figshare,all,1
+2025-11,HAL,all,28
+2025-11,HAL,rev,4
+2025-11,OSF Preprints (OSF Preprints),all,1
+2025-11,Open Science Framework,all,35
+2025-11,Open Science Framework,rev,2
+2025-11,Preprints.org,all,113
+2025-11,Preprints.org,rev,8
+2025-11,Research Square,all,232
+2025-11,Research Square,rev,16
+2025-11,SSRN Electronic Journal,all,81
+2025-11,SSRN Electronic Journal,rev,1
+2025-11,TechRxiv,all,140
+2025-11,TechRxiv,rev,28
+2025-11,Zenodo (CERN European Organization for Nuclear Research),all,713
+2025-11,Zenodo (CERN European Organization for Nuclear Research),rev,5
+2025-11,arXiv,all,3949
+2025-11,arXiv,rev,17
+2025-12,Authorea,all,41
+2025-12,Engineering Archive (engrXiv),all,27
+2025-12,Engineering Archive (engrXiv),rev,2
+2025-12,Figshare,all,3
+2025-12,Figshare,rev,1
+2025-12,HAL,all,35
+2025-12,HAL,rev,1
+2025-12,OSF Preprints (OSF Preprints),all,4
+2025-12,Open Science Framework,all,11
+2025-12,Open Science Framework,rev,1
+2025-12,Preprints.org,all,145
+2025-12,Preprints.org,rev,12
+2025-12,Research Square,all,202
+2025-12,Research Square,rev,8
+2025-12,SSRN Electronic Journal,all,52
+2025-12,TechRxiv,all,160
+2025-12,TechRxiv,rev,38
+2025-12,Zenodo (CERN European Organization for Nuclear Research),all,1248
+2025-12,Zenodo (CERN European Organization for Nuclear Research),rev,8
+2025-12,arXiv,all,3778
+2025-12,arXiv,rev,27
+2026-01,Authorea,all,59
+2026-01,Authorea,rev,2
+2026-01,Engineering Archive (engrXiv),all,15
+2026-01,Engineering Archive (engrXiv),rev,1
+2026-01,Figshare,all,104
+2026-01,Figshare,rev,2
+2026-01,HAL,all,101
+2026-01,HAL,rev,2
+2026-01,OSF Preprints (OSF Preprints),all,3
+2026-01,Open Science Framework,all,880
+2026-01,Open Science Framework,rev,57
+2026-01,Preprints.org,all,127
+2026-01,Preprints.org,rev,10
+2026-01,Research Square,all,204
+2026-01,Research Square,rev,9
+2026-01,SSRN Electronic Journal,all,19011
+2026-01,SSRN Electronic Journal,rev,800
+2026-01,TechRxiv,all,208
+2026-01,TechRxiv,rev,33
+2026-01,Zenodo (CERN European Organization for Nuclear Research),all,1512
+2026-01,Zenodo (CERN European Organization for Nuclear Research),rev,4
+2026-01,arXiv,all,4689
+2026-01,arXiv,rev,44
+2026-01,viXra,all,2
+2026-02,Authorea,all,65
+2026-02,Authorea,rev,2
+2026-02,Engineering Archive (engrXiv),all,10
+2026-02,Engineering Archive (engrXiv),rev,1
+2026-02,Figshare,all,7
+2026-02,HAL,all,53
+2026-02,HAL,rev,4
+2026-02,Open Science Framework,all,34
+2026-02,Open Science Framework,rev,1
+2026-02,Preprints.org,all,104
+2026-02,Preprints.org,rev,6
+2026-02,Research Square,all,254
+2026-02,Research Square,rev,14
+2026-02,SSRN Electronic Journal,all,205
+2026-02,SSRN Electronic Journal,rev,5
+2026-02,TechRxiv,all,289
+2026-02,TechRxiv,rev,35
+2026-02,Zenodo (CERN European Organization for Nuclear Research),all,1540
+2026-02,Zenodo (CERN European Organization for Nuclear Research),rev,13
+2026-02,arXiv,all,4919
+2026-02,arXiv,rev,26
+2026-03,Authorea,all,83
+2026-03,Authorea,rev,3
+2026-03,Engineering Archive (engrXiv),all,30
+2026-03,Engineering Archive (engrXiv),rev,2
+2026-03,Figshare,all,13
+2026-03,Figshare,rev,1
+2026-03,HAL,all,67
+2026-03,HAL,rev,4
+2026-03,Open Science Framework,all,38
+2026-03,Open Science Framework,rev,2
+2026-03,Preprints.org,all,128
+2026-03,Preprints.org,rev,12
+2026-03,Research Square,all,323
+2026-03,Research Square,rev,15
+2026-03,SSRN Electronic Journal,all,248
+2026-03,SSRN Electronic Journal,rev,5
+2026-03,TechRxiv,all,24
+2026-03,TechRxiv,rev,5
+2026-03,Zenodo (CERN European Organization for Nuclear Research),all,2596
+2026-03,Zenodo (CERN European Organization for Nuclear Research),rev,20
+2026-03,arXiv,all,5824
+2026-03,arXiv,rev,47
+2026-04,Authorea,all,20
+2026-04,Authorea,rev,2
+2026-04,Engineering Archive (engrXiv),all,24
+2026-04,Engineering Archive (engrXiv),rev,1
+2026-04,Figshare,all,43
+2026-04,HAL,all,47
+2026-04,HAL,rev,1
+2026-04,OSF Preprints (OSF Preprints),all,5
+2026-04,Open Science Framework,all,33
+2026-04,Open Science Framework,rev,3
+2026-04,Preprints.org,all,119
+2026-04,Preprints.org,rev,18
+2026-04,Research Square,all,367
+2026-04,Research Square,rev,17
+2026-04,SSRN Electronic Journal,all,249
+2026-04,SSRN Electronic Journal,rev,7
+2026-04,Zenodo (CERN European Organization for Nuclear Research),all,2566
+2026-04,Zenodo (CERN European Organization for Nuclear Research),rev,25
+2026-04,arXiv,all,5959
+2026-04,arXiv,rev,45
+2026-05,Authorea,all,6
+2026-05,Authorea,rev,1
+2026-05,Engineering Archive (engrXiv),all,12
+2026-05,Figshare,all,44
+2026-05,HAL,all,56
+2026-05,HAL,rev,3
+2026-05,OSF Preprints (OSF Preprints),all,1
+2026-05,Open Science Framework,all,62
+2026-05,Open Science Framework,rev,7
+2026-05,Preprints.org,all,101
+2026-05,Preprints.org,rev,17
+2026-05,Research Square,all,398
+2026-05,Research Square,rev,29
+2026-05,SSRN Electronic Journal,all,219
+2026-05,SSRN Electronic Journal,rev,9
+2026-05,Zenodo (CERN European Organization for Nuclear Research),all,2742
+2026-05,Zenodo (CERN European Organization for Nuclear Research),rev,45
+2026-05,arXiv,all,9729
+2026-05,arXiv,rev,49
+2026-06,Authorea,all,4
+2026-06,Engineering Archive (engrXiv),all,21
+2026-06,Figshare,all,25
+2026-06,HAL,all,72
+2026-06,HAL,rev,2
+2026-06,OSF Preprints (OSF Preprints),all,2
+2026-06,Open Science Framework,all,54
+2026-06,Open Science Framework,rev,4
+2026-06,Preprints.org,all,132
+2026-06,Preprints.org,rev,27
+2026-06,Research Square,all,467
+2026-06,Research Square,rev,20
+2026-06,SSRN Electronic Journal,all,246
+2026-06,SSRN Electronic Journal,rev,5
+2026-06,Zenodo (CERN European Organization for Nuclear Research),all,2513
+2026-06,Zenodo (CERN European Organization for Nuclear Research),rev,27
+2026-06,arXiv,all,7862
+2026-06,arXiv,rev,54
+2026-07,Authorea,all,5
+2026-07,Engineering Archive (engrXiv),all,23
+2026-07,Engineering Archive (engrXiv),rev,1
+2026-07,Figshare,all,42
+2026-07,HAL,all,50
+2026-07,HAL,rev,1
+2026-07,OSF Preprints (OSF Preprints),all,2
+2026-07,Open Science Framework,all,192
+2026-07,Open Science Framework,rev,14
+2026-07,Preprints.org,all,118
+2026-07,Preprints.org,rev,18
+2026-07,Research Square,all,516
+2026-07,Research Square,rev,23
+2026-07,SSRN Electronic Journal,all,218
+2026-07,SSRN Electronic Journal,rev,7
+2026-07,Zenodo (CERN European Organization for Nuclear Research),all,2473
+2026-07,Zenodo (CERN European Organization for Nuclear Research),rev,35
+2026-07,arXiv,all,7685
+2026-07,arXiv,rev,55
+2026-08,Authorea,all,1
+2026-08,Engineering Archive (engrXiv),all,24
+2026-08,Figshare,all,46
+2026-08,Figshare,rev,2
+2026-08,HAL,all,41
+2026-08,HAL,rev,2
+2026-08,OSF Preprints (OSF Preprints),all,5
+2026-08,Open Science Framework,all,168
+2026-08,Open Science Framework,rev,10
+2026-08,Preprints.org,all,160
+2026-08,Preprints.org,rev,28
+2026-08,Research Square,all,650
+2026-08,Research Square,rev,25
+2026-08,SSRN Electronic Journal,all,233
+2026-08,SSRN Electronic Journal,rev,8
+2026-08,Zenodo (CERN European Organization for Nuclear Research),all,2784
+2026-08,Zenodo (CERN European Organization for Nuclear Research),rev,25
+2026-08,arXiv,all,8716
+2026-08,arXiv,rev,51
+2026-09,Authorea,all,4
+2026-09,Engineering Archive (engrXiv),all,27
+2026-09,Engineering Archive (engrXiv),rev,3
+2026-09,Figshare,all,87
+2026-09,Figshare,rev,1
+2026-09,HAL,all,91
+2026-09,HAL,rev,2
+2026-09,OSF Preprints (OSF Preprints),all,1
+2026-09,Preprints.org,all,210
+2026-09,Preprints.org,rev,36
+2026-09,Research Square,all,683
+2026-09,Research Square,rev,29
+2026-09,SSRN Electronic Journal,all,249
+2026-09,SSRN Electronic Journal,rev,8
+2026-09,Zenodo (CERN European Organization for Nuclear Research),all,2976
+2026-09,Zenodo (CERN European Organization for Nuclear Research),rev,36
+2026-09,arXiv,all,11978
+2026-09,arXiv,rev,60
+2026-10,Authorea,all,3
+2026-10,Engineering Archive (engrXiv),all,10
+2026-10,Figshare,all,98
+2026-10,Figshare,rev,8
+2026-10,HAL,all,88
+2026-10,HAL,rev,3
+2026-10,OSF Preprints (OSF Preprints),all,3
+2026-10,Open Science Framework,all,1
+2026-10,Preprints.org,all,316
+2026-10,Preprints.org,rev,52
+2026-10,Research Square,all,724
+2026-10,Research Square,rev,27
+2026-10,SSRN Electronic Journal,all,200
+2026-10,SSRN Electronic Journal,rev,7
+2026-10,Zenodo (CERN European Organization for Nuclear Research),all,4312
+2026-10,Zenodo (CERN European Organization for Nuclear Research),rev,66
+2026-10,arXiv,all,15034
+2026-10,arXiv,rev,82
+2026-11,Authorea,all,12
+2026-11,Engineering Archive (engrXiv),all,13
+2026-11,Figshare,all,100
+2026-11,Figshare,rev,3
+2026-11,HAL,all,79
+2026-11,HAL,rev,5
+2026-11,OSF Preprints (OSF Preprints),all,1
+2026-11,Preprints.org,all,329
+2026-11,Preprints.org,rev,51
+2026-11,Research Square,all,1032
+2026-11,Research Square,rev,35
+2026-11,SSRN Electronic Journal,all,201
+2026-11,SSRN Electronic Journal,rev,9
+2026-11,Zenodo (CERN European Organization for Nuclear Research),all,5700
+2026-11,Zenodo (CERN European Organization for Nuclear Research),rev,82
+2026-11,arXiv,all,13872
+2026-11,arXiv,rev,77
+2026-12,Authorea,all,3
+2026-12,Engineering Archive (engrXiv),all,19
+2026-12,Engineering Archive (engrXiv),rev,2
+2026-12,Figshare,all,277
+2026-12,Figshare,rev,8
+2026-12,HAL,all,54
+2026-12,HAL,rev,5
+2026-12,OSF Preprints (OSF Preprints),all,6
+2026-12,Open Science Framework,all,3
+2026-12,Preprints.org,all,423
+2026-12,Preprints.org,rev,48
+2026-12,Research Square,all,1091
+2026-12,Research Square,rev,33
+2026-12,SSRN Electronic Journal,all,131
+2026-12,SSRN Electronic Journal,rev,3
+2026-12,Zenodo (CERN European Organization for Nuclear Research),all,9692
+2026-12,Zenodo (CERN European Organization for Nuclear Research),rev,119
+2026-12,arXiv,all,13783
+2026-12,arXiv,rev,70

@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+labels_manual_check.xlsx
+*.parquet
