@@ -84,6 +84,16 @@
    0.4445,
    0.2826,
    0.7729
+  ],
+  "title_pre_main_sample": [
+   0.561,
+   0.385,
+   0.842
+  ],
+  "title_post_main_sample": [
+   0.236,
+   0.141,
+   0.602
   ]
  },
  "prevalence": {

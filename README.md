@@ -27,7 +27,7 @@ pip install -r requirements.txt
 python analysis.py
 ```
 
-Everything from the raw metadata: [open the notebook in Colab](https://colab.research.google.com/github/krrrrqqqq/arxiv-rule-study/blob/main/arxiv_rule_study.ipynb) and run all cells (about 10 minutes, about 6 GB of disk). The notebook fetches the other files from this repository by itself.
+Everything from the raw metadata: [open the notebook in Colab](https://colab.research.google.com/github/krrrrqqqq/arxiv-rule-study/blob/main/arxiv_rule_study.ipynb) and run all cells (about 15 minutes, about 6 GB of disk). The notebook fetches the other files from this repository by itself.
 
 ## Columns of `arxiv_monthly_series.csv`
 
@@ -35,7 +35,7 @@ Everything from the raw metadata: [open the notebook in Colab](https://colab.res
 
 ## Limits
 
-* The title rule is precise (0.89) but finds a little under half of all reviews and position papers before the rule and about a fifth after it.
+* The title rule is precise (0.89) but finds a little under half of all reviews and position papers before the rule and about a fifth after it (recall 0.46 and 0.21 from both validation samples together; 0.56 and 0.24 from the main sample alone).
 * The reference labels behind these figures were assigned by a language model from titles and key abstract sentences. They are not human labels.
 * The data show papers that appeared, not submissions.
 
